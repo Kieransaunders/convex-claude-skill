@@ -1,0 +1,34 @@
+{
+  "name": "convex-claude-skill",
+  "version": "1.0.0",
+  "description": "A Claude Code skill for building applications with Convex",
+  "main": "index.js",
+  "bin": {
+    "convex-claude-skill": "./bin/install.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kieransaunders/convex-claude-skill.git"
+  },
+  "keywords": [
+    "claude",
+    "convex",
+    "skill",
+    "ai"
+  ],
+  "author": "Kieran Saunders",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Kieransaunders/convex-claude-skill/issues"
+  },
+  "homepage": "https://github.com/Kieransaunders/convex-claude-skill#readme",
+  "files": [
+    "bin",
+    "references",
+    "SKILL.md",
+    "README.md"
+  ]
+}
